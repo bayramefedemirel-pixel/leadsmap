@@ -1,0 +1,15 @@
+#python onbellek dosyaları 
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# sanalar ortam (virtual environment)
+venv/
+.venv/
+env/
+
+#gizli cevre degiskenleri 
+.env 
+
