@@ -25,9 +25,23 @@ Uygulama, işletmelerin web sitesi eksikliklerini, Google Harita puan kritikliğ
 
 ## 🚀 Kurulum ve Çalıştırma
 
-Projeyi yerel bilgisayarınızda çalıştırmak için aşağıdaki adımları sırasıyla takip edebilirsiniz:
 
-### 1. Depoyu Klonlayın
+Projeyi yerel bilgisayarınızda çalıştırmak için aşağıdaki komutları sırasıyla terminalinizde çalıştırabilirsiniz:
+
 ```bash
+# 1. Depoyu Klonlayın
 git clone [https://github.com/bayramefedemirel-pixel/LeadsMap.git](https://github.com/bayramefedemirel-pixel/LeadsMap.git)
 cd LeadsMap
+
+# 2. Sanal Ortam Oluşturun ve Aktif Edin (Windows için)
+python -m venv venv
+venv\Scripts\activate
+
+# macOS / Linux kullanıyorsanız aktif etmek için üstteki yerine bunu yazın:
+# source venv/bin/activate
+
+# 3. Bağımlılıkları Yükleyin
+pip install -r requirements.txt
+
+# 4. Uygulamayı Başlatın
+python app.py
